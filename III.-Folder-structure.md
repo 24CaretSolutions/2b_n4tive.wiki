@@ -24,10 +24,12 @@ For example,
   /NavLink
   api.js
   container.jsx
+  container.spec.jsx
   index.jsx
   index.spec.jsx
   styles.js
   utils.js
+  utils.spec.js
 ```
 We divide components into presentational and container components following the pattern which is described [here](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0). Container part of the component goes to `container.jsx` when presentational part goes to `index.jsx`.
 
@@ -44,15 +46,22 @@ Every scene folder generally contain the same set of folders and files as compon
   ...
 ```
 
-### Store structure
+### Store folder structure
 
-Folder tree inside `store` mirrors application central store object. In the top-level folder it has a root reducer that combines lower level reducers into one which is used in initializing store function. Every second level folder contains all files that are necessary to put or get particular piece of data to/from application central store such as reducers, action types, action, utilities and test suites. Besides that, second level folders contain its own root reducer that combines reducers of nested state items.
+Folder tree inside `store` mirrors application central store object. In the top-level folder it has a root reducer that combines lower level reducers into one which is used in initializing store function. Every second level folder contains all files that are necessary to put or get particular piece of data to/from application central store such as reducers, action types, action, utilities and test suites. Besides that, second level folders contain its own root reducer that combines reducers of nested state items. Overall, there are three level of nesting in the store folder.
 
 Example of folder tree is shown below:
 ```
 /store
   /data
     /comments
+      __snapshots__
+      actions.js
+      actions.spec.js
+      actionTypes.js
+      api.js
+      reducer.js
+      reducer.spec.js
     /events
     /users
     ...
