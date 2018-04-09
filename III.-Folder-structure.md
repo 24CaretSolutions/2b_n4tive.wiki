@@ -74,3 +74,9 @@ Example of folder tree is shown below:
   reducer.js
 ```
 
+### Services folder structure
+
+Services are independent modules that can be used by components or scenes. Here is a short description of each module:
+`/api` - wrapper (or adapter) around all api calls
+`/propTypes` - type definitions of frequently used pieces of data
+`/utils` - application utility functions
