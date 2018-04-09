@@ -68,7 +68,7 @@ Example of folder tree is shown below:
     reducer.js
   /screen
     /alert
-    /search
+    /searchBar
     ...
     reducer.js
   reducer.js
