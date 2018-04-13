@@ -22,3 +22,4 @@ Please feel free to disable any of the rules for a file scope or for the next li
 
 ### Expo.io
 
+Follow the official [documentation](https://docs.expo.io/versions/v26.0.0/introduction/installation) to run and debug the app in your local enviroment
