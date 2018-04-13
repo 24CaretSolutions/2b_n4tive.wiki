@@ -1,3 +1,7 @@
+### Component tree chart
+
+The chart represents 'parent-child' relationships between all components and scenes. It aims to visualize application structure and help to reuse any of its part. The chart is available by the [link](https://drive.google.com/file/d/1e7lPaA4x9Wevb9cHwWPw4Wh7p5Kl1vlV/view?usp=sharing). Feel free to edit the chart when committing any changes to the tree structure
+
 ### Naming
 
 * use nouns and adjectives to name a component; name should reflect component's purpose and what UI element will be eventually rendered on the screen (button, toggle, bar, list, etc)
