@@ -1,6 +1,10 @@
 ### Component tree chart
 
-The chart represents 'parent-child' relationships between all components and scenes. It aims to visualize application structure and help to reuse any of its part. The chart is available by the [link](https://drive.google.com/file/d/1e7lPaA4x9Wevb9cHwWPw4Wh7p5Kl1vlV/view?usp=sharing). Feel free to edit the chart when committing any changes to the tree structure
+The chart represents 'parent-child' relationships between all components and scenes. It aims to visualize application structure and help to reuse any of its part. 
+
+[chart.png](https://drive.google.com/file/d/11Qa7ghW3-SrPuY6YvGQQ0d5FL6jauPZp/view?usp=sharing)
+
+The editable chart is available by the [link](https://drive.google.com/file/d/1e7lPaA4x9Wevb9cHwWPw4Wh7p5Kl1vlV/view?usp=sharing). Feel free to edit the chart when committing any changes to the tree structure
 
 ### Naming
 
