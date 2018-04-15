@@ -81,3 +81,8 @@ Services are independent modules that can be used by components or scenes. Here 
 `/constants` - any constants that used in the app (eg colours or shared styles)  
 `/propTypes` - type definitions of frequently used pieces of data  
 `/utils` - application utility functions
+
+### Global aliases
+
+Sometimes when importing module from another branch of the folder tree, it is better to use an absolute path rather than an relative one. For that cases use the following global file path aliases:  
+`~` - project root folder
