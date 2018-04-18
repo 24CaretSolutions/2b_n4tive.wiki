@@ -79,3 +79,18 @@ Some rules for container components:
   	HomePageContainer
   );
   ```
+
+### Higher Order Components
+
+Don't forger to add _displayName_ property to all higher order components. That will make debugging a bit more easier. Here is an example for `withToggle` component:
+```
+function withToggle(Component) {
+  function Wrapper(props) {
+    ...
+    return <Component {...props} />
+  }
+
+  Wrapper.displayName = `withToggle(${Component.displayName || Component.name})`;
+  return Wrapper;
+}
+```
